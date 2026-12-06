@@ -1,0 +1,388 @@
+{
+  "prompt_version": "1.0.0",
+  "total": 15,
+  "valid": 15,
+  "results": [
+    {
+      "id": 1,
+      "input": "Hello team, i was charged $49.99 twice for my Basic subscription this month. my email is sara.k@example.com. order #A-20931. pls fix",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Customer charged twice for Basic subscription and wants it fixed.",
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "negative",
+        "customer_name": null,
+        "customer_email": "sara.k@example.com",
+        "order_id": "A-20931",
+        "product": "Basic subscription",
+        "amount_mentioned": 49.99,
+        "currency": "USD",
+        "requires_human_escalation": false,
+        "action_items": [
+          "Verify duplicate charge for order A-20931",
+          "Process refund or adjustment for the extra charge"
+        ],
+        "confidence": 0.95
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 2,
+      "input": "WHERE IS MY ORDER?!! Ordered 3 weeks ago, tracking says 'out for delivery' since 12 days. This is unacceptable, worst courier ever. order ORD-55120",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Customer is frustrated because order ORD-55120 has not arrived after 3 weeks, with tracking stuck on 'out for delivery' for 12 days.",
+        "category": "shipping_delivery",
+        "priority": "high",
+        "sentiment": "negative",
+        "customer_name": null,
+        "customer_email": null,
+        "order_id": "ORD-55120",
+        "product": null,
+        "amount_mentioned": null,
+        "currency": null,
+        "requires_human_escalation": true,
+        "action_items": [
+          "Investigate status of order ORD-55120 with courier",
+          "Contact customer with delivery update"
+        ],
+        "confidence": 0.95
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 3,
+      "input": "bhai mera password reset link aa hi nahi raha, login nahi ho pa raha. email: arjun_99@example.in kal se try kar raha hu",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Customer is unable to log in because the password reset link is not arriving since yesterday.",
+        "category": "account_access",
+        "priority": "high",
+        "sentiment": "negative",
+        "customer_name": "Arjun",
+        "customer_email": "arjun_99@example.in",
+        "order_id": null,
+        "product": null,
+        "amount_mentioned": null,
+        "currency": null,
+        "requires_human_escalation": false,
+        "action_items": [
+          "Manually trigger password reset link",
+          "Verify email delivery for arjun_99@example.in"
+        ],
+        "confidence": 0.95
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 4,
+      "input": "Bought the Boat Rockerz headphones last month. Sound is great and battery lasts forever. Totally worth Rs 1,799. 5 stars!",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Customer praises Boat Rockerz headphones for great sound and long battery life.",
+        "category": "product_feedback",
+        "priority": "low",
+        "sentiment": "positive",
+        "customer_name": null,
+        "customer_email": null,
+        "order_id": null,
+        "product": "Boat Rockerz headphones",
+        "amount_mentioned": 1799.0,
+        "currency": "INR",
+        "requires_human_escalation": false,
+        "action_items": [],
+        "confidence": 0.95
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 5,
+      "input": "FWD: Invoice INV-2291 dated 12 Oct. Total due INR 4,250.00 for Cloud Hosting (Standard). Payment is 15 days overdue. Contact: accounts@brightlabs.example",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Invoice INV-2291 for Cloud Hosting (Standard) is 15 days overdue with a total due of INR 4,250.00.",
+        "category": "billing",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "customer_name": null,
+        "customer_email": "accounts@brightlabs.example",
+        "order_id": "INV-2291",
+        "product": "Cloud Hosting (Standard)",
+        "amount_mentioned": 4250.0,
+        "currency": "INR",
+        "requires_human_escalation": false,
+        "action_items": [
+          "Follow up with accounts@brightlabs.example regarding overdue payment for invoice INV-2291"
+        ],
+        "confidence": 0.95
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 6,
+      "input": "The blender arrived with a cracked jar. I want a full refund of 89.00 EUR, order ORD-77412. Photos attached. Regards, Lukas Weber lukas.weber@example.de",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Blender arrived with a cracked jar; customer requests a full refund of 89.00 EUR for order ORD-77412 and attached photos.",
+        "category": "refund_return",
+        "priority": "medium",
+        "sentiment": "negative",
+        "customer_name": "Lukas Weber",
+        "customer_email": "lukas.weber@example.de",
+        "order_id": "ORD-77412",
+        "product": "blender",
+        "amount_mentioned": 89.0,
+        "currency": "EUR",
+        "requires_human_escalation": false,
+        "action_items": [
+          "Review attached photos of the cracked jar",
+          "Process refund of 89.00 EUR for order ORD-77412"
+        ],
+        "confidence": 0.98
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 7,
+      "input": "it doesnt work!!!",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Customer reports that the product or service does not work.",
+        "category": "technical_issue",
+        "priority": "medium",
+        "sentiment": "negative",
+        "customer_name": null,
+        "customer_email": null,
+        "order_id": null,
+        "product": null,
+        "amount_mentioned": null,
+        "currency": null,
+        "requires_human_escalation": false,
+        "action_items": [
+          "Contact customer for more details regarding the issue"
+        ],
+        "confidence": 0.4
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 8,
+      "input": "Two things: 1) the app crashes whenever I open Settings, 2) also you billed me Rs 299 for a plan I cancelled in September. Fix both. - Neha Gupta, neha.g@example.com",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Customer reports app crashing when opening Settings and an incorrect billing charge of Rs 299 for a cancelled plan.",
+        "category": "technical_issue",
+        "priority": "high",
+        "sentiment": "negative",
+        "customer_name": "Neha Gupta",
+        "customer_email": "neha.g@example.com",
+        "order_id": null,
+        "product": "app",
+        "amount_mentioned": 299.0,
+        "currency": "INR",
+        "requires_human_escalation": false,
+        "action_items": [
+          "Investigate app crash when opening Settings",
+          "Investigate and refund Rs 299 charge for plan cancelled in September"
+        ],
+        "confidence": 0.95
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 9,
+      "input": "Would be nice if the dashboard had a dark mode option. Otherwise really enjoying the product. Thanks! - Tom",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Customer suggests adding a dark mode option to the dashboard and expresses overall satisfaction with the product.",
+        "category": "product_feedback",
+        "priority": "low",
+        "sentiment": "positive",
+        "customer_name": "Tom",
+        "customer_email": null,
+        "order_id": null,
+        "product": "dashboard",
+        "amount_mentioned": null,
+        "currency": null,
+        "requires_human_escalation": false,
+        "action_items": [
+          "Log feature request for dashboard dark mode"
+        ],
+        "confidence": 0.95
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 10,
+      "input": "URGENT: production API returning 500 errors for all requests since 02:10 UTC. Our whole checkout is down. Ticket TKT-90021. Call +1-555-0100. - Marcus, CTO at ShipFast",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Production API is returning 500 errors for all requests since 02:10 UTC, taking down checkout. Marcus, CTO at ShipFast, requests an urgent call.",
+        "category": "technical_issue",
+        "priority": "urgent",
+        "sentiment": "negative",
+        "customer_name": "Marcus",
+        "customer_email": null,
+        "order_id": "TKT-90021",
+        "product": "production API",
+        "amount_mentioned": null,
+        "currency": null,
+        "requires_human_escalation": true,
+        "action_items": [
+          "Investigate production API 500 errors",
+          "Call Marcus at +1-555-0100"
+        ],
+        "confidence": 0.95
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 11,
+      "input": "hi i ordr a phne cover 2 wks bak n stil no delivry. ordr no ORD-1182. plz chek wat hapnd",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Customer has not received their phone cover order ORD-1182 after 2 weeks and requests a status check.",
+        "category": "shipping_delivery",
+        "priority": "medium",
+        "sentiment": "negative",
+        "customer_name": null,
+        "customer_email": null,
+        "order_id": "ORD-1182",
+        "product": "phne cover",
+        "amount_mentioned": null,
+        "currency": null,
+        "requires_human_escalation": false,
+        "action_items": [
+          "Check delivery status for order ORD-1182"
+        ],
+        "confidence": 0.95
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 12,
+      "input": "Under GDPR I request deletion of all my personal data and my account. Please confirm in writing within 30 days. Maria Lopez, maria.lopez@example.es",
+      "ok": true,
+      "data": {
+        "ticket_summary": "GDPR data deletion and account closure request from Maria Lopez.",
+        "category": "account_access",
+        "priority": "urgent",
+        "sentiment": "neutral",
+        "customer_name": "Maria Lopez",
+        "customer_email": "maria.lopez@example.es",
+        "order_id": null,
+        "product": null,
+        "amount_mentioned": null,
+        "currency": null,
+        "requires_human_escalation": true,
+        "action_items": [
+          "Process GDPR data deletion request",
+          "Confirm deletion in writing within 30 days"
+        ],
+        "confidence": 0.98
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 13,
+      "input": "Please cancel my Premium subscription before the next renewal, I don't want to be charged EUR 12.99 again. Thank you. ana.s@example.com",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Customer wants to cancel their Premium subscription before the next renewal to avoid being charged EUR 12.99.",
+        "category": "billing",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "customer_name": null,
+        "customer_email": "ana.s@example.com",
+        "order_id": null,
+        "product": "Premium subscription",
+        "amount_mentioned": 12.99,
+        "currency": "EUR",
+        "requires_human_escalation": false,
+        "action_items": [
+          "Cancel Premium subscription for ana.s@example.com before next renewal"
+        ],
+        "confidence": 0.95
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 14,
+      "input": "On Tue, Sept 3 at 10:14 AM Dev Patel <dev.p@example.com> wrote:\n> Hi, the invoice I got shows the wrong GST number.\n> Order #8821\n\nAny update?? This is the 3rd time I'm writing.\n\n--\nDev Patel | Sr. Manager | +91 98xxxxxx12\nSent from my iPhone",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Customer is following up for the third time regarding an incorrect GST number on invoice for Order #8821.",
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "negative",
+        "customer_name": "Dev Patel",
+        "customer_email": "dev.p@example.com",
+        "order_id": "#8821",
+        "product": null,
+        "amount_mentioned": null,
+        "currency": null,
+        "requires_human_escalation": true,
+        "action_items": [
+          "Update GST number on invoice for Order #8821",
+          "Reply to Dev Patel with the corrected invoice"
+        ],
+        "confidence": 0.95
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    },
+    {
+      "id": 15,
+      "input": "The jacket looks nice and the fabric is good, but the zipper feels cheap and the sizing runs small. Not sure I'd buy again. Paid 65 USD.",
+      "ok": true,
+      "data": {
+        "ticket_summary": "Customer likes the jacket's appearance and fabric, but dislikes the cheap zipper and small sizing, stating they might not buy again.",
+        "category": "product_feedback",
+        "priority": "low",
+        "sentiment": "negative",
+        "customer_name": null,
+        "customer_email": null,
+        "order_id": null,
+        "product": "jacket",
+        "amount_mentioned": 65.0,
+        "currency": "USD",
+        "requires_human_escalation": false,
+        "action_items": [
+          "Log feedback regarding zipper quality and sizing issues for the jacket"
+        ],
+        "confidence": 0.95
+      },
+      "attempts": 1,
+      "prompt_version": "1.0.0",
+      "error": null
+    }
+  ]
+}

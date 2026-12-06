@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "text": "Hello team, i was charged $49.99 twice for my Basic subscription this month. my email is sara.k@example.com. order #A-20931. pls fix"
+  },
+  {
+    "id": 2,
+    "text": "WHERE IS MY ORDER?!! Ordered 3 weeks ago, tracking says 'out for delivery' since 12 days. This is unacceptable, worst courier ever. order ORD-55120"
+  },
+  {
+    "id": 3,
+    "text": "bhai mera password reset link aa hi nahi raha, login nahi ho pa raha. email: arjun_99@example.in kal se try kar raha hu"
+  },
+  {
+    "id": 4,
+    "text": "Bought the Boat Rockerz headphones last month. Sound is great and battery lasts forever. Totally worth Rs 1,799. 5 stars!"
+  },
+  {
+    "id": 5,
+    "text": "FWD: Invoice INV-2291 dated 12 Oct. Total due INR 4,250.00 for Cloud Hosting (Standard). Payment is 15 days overdue. Contact: accounts@brightlabs.example"
+  },
+  {
+    "id": 6,
+    "text": "The blender arrived with a cracked jar. I want a full refund of 89.00 EUR, order ORD-77412. Photos attached. Regards, Lukas Weber lukas.weber@example.de"
+  },
+  {
+    "id": 7,
+    "text": "it doesnt work!!!"
+  },
+  {
+    "id": 8,
+    "text": "Two things: 1) the app crashes whenever I open Settings, 2) also you billed me Rs 299 for a plan I cancelled in September. Fix both. - Neha Gupta, neha.g@example.com"
+  },
+  {
+    "id": 9,
+    "text": "Would be nice if the dashboard had a dark mode option. Otherwise really enjoying the product. Thanks! - Tom"
+  },
+  {
+    "id": 10,
+    "text": "URGENT: production API returning 500 errors for all requests since 02:10 UTC. Our whole checkout is down. Ticket TKT-90021. Call +1-555-0100. - Marcus, CTO at ShipFast"
+  },
+  {
+    "id": 11,
+    "text": "hi i ordr a phne cover 2 wks bak n stil no delivry. ordr no ORD-1182. plz chek wat hapnd"
+  },
+  {
+    "id": 12,
+    "text": "Under GDPR I request deletion of all my personal data and my account. Please confirm in writing within 30 days. Maria Lopez, maria.lopez@example.es"
+  },
+  {
+    "id": 13,
+    "text": "Please cancel my Premium subscription before the next renewal, I don't want to be charged EUR 12.99 again. Thank you. ana.s@example.com"
+  },
+  {
+    "id": 14,
+    "text": "On Tue, Sept 3 at 10:14 AM Dev Patel <dev.p@example.com> wrote:\n> Hi, the invoice I got shows the wrong GST number.\n> Order #8821\n\nAny update?? This is the 3rd time I'm writing.\n\n--\nDev Patel | Sr. Manager | +91 98xxxxxx12\nSent from my iPhone"
+  },
+  {
+    "id": 15,
+    "text": "The jacket looks nice and the fabric is good, but the zipper feels cheap and the sizing runs small. Not sure I'd buy again. Paid 65 USD."
+  }
+]
